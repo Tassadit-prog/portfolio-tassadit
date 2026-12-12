@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.EvaluationSommative01" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.EvaluationSommative01" parent="Base.Theme.EvaluationSommative01" />
+</resources>

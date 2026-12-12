@@ -1,0 +1,7 @@
+# Android Studio
+**/build/
+**/.gradle/
+**/.idea/
+**/local.properties
+*.apk
+*.aab
